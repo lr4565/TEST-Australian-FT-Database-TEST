@@ -506,7 +506,7 @@ function displayItem(record, prev_id, next_id, compound_object) {
 
 /* get objectid from URL */
 let url = new URL(window.location);
-var itemPageId = url.browseParams.get('id');
+var itemPageId = url.searchParams.get('id');
 
 /* function to init page after loading cb_items */
 var itemPageInit = function (cb_items) {
