@@ -398,4 +398,15 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   text-decoration: underline;
 }
 
+/* results page > distressing content buttons */
+.btn-distressing {
+  background-color: #ff8580;
+  border-color: #c4413b;
+  color: #3F382D;
+
+  &:hover {
+    background-color: #62201e;
+    color: white;
+  }
+}
 
