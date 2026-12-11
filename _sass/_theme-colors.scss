@@ -386,3 +386,8 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   color: #1abc9c;
   text-decoration: underline;
 }
+
+/* links on the record pages */
+#item-metadata .btn-link {
+  font-size: inherit;
+}
