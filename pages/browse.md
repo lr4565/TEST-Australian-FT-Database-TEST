@@ -1,9 +1,9 @@
 ---
 title: Search
-layout: browse
-permalink: /browse.html
-# see _data/config-browse.csv for display options
-# the Browse visualization will be added below the content in this file
+layout: search
+permalink: /search.html
+# see _data/config-search.csv for display options
+# the Search visualization will be added below the content in this file
 ---
 
 <div class="accordion mb-3 mt-4" id="searchTipsAccordion">
