@@ -341,12 +341,12 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
 
 /* Custom colours for View on Timeline buttons */
 .btn-timeline {
-  background-color: #EDE7F3;
+  background-color: #ccccff;
   border-color: #C9B8D6;
   color: #3E3447;
 
   &:hover {
-    background-color: #51405F;
+    background-color: #473c5d;
     border-color: #40304D;
     color: #FFFFFF;
   }
@@ -365,7 +365,7 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
-/* Custom inactive search results tab colour */
+/* Custom inactive search results tab heading colour */
 .search-tabs .nav-link:not(.active) {
   color: #1abc9c;
 }
