@@ -4,20 +4,24 @@ layout: page
 custom-foot: js/browse-js.html
 ---
 
-<h2 class="mt-4 mb-4 text-start">Search the Database</h2>
+<div class="row mt-4">
+  <aside class="col-lg-3">
+    {{ content }}
+  </aside>
 
-<div class="row mb-3 justify-content-center">
-    <div class="col-md-8 text-center">
-        <form role="search" id="browseFilter" onsubmit="submitFilter(); return false;">
-            <div class="input-group input-group-lg">
-                <input type="text" class="form-control border-3 border-dark" id="filterTextBox" placeholder="Type here to search... " aria-label="Search"> 
-                <button class="btn btn-success" type="submit" title="Filter items" id="filterButton" >Search</button>
-                <button class="btn btn-outline-dark filter" onclick="resetFilter(); return false;" data-filter="">Reset</button>
-            </div>
-        </form>
+  <div class="col-lg-9">
+    <h2 class="mb-4">Search the Database</h2>
 
-{{ content }}
-</div>
+    <form role="search" id="browseFilter" onsubmit="submitFilter(); return false;">
+      <div class="input-group input-group-lg">
+        <input type="text" class="form-control border-3 border-dark"
+               id="filterTextBox" placeholder="Type here to search..." aria-label="Search">
+        <button class="btn btn-success" type="submit" id="filterButton">Search</button>
+        <button class="btn btn-outline-dark filter" onclick="resetFilter(); return false;">Reset</button>
+      </div>
+    </form>
+
+    <div class="row mt-4 align-items-center">
     
 <div class="row mt-4 align-items-center">
     <div class="col">
@@ -43,6 +47,9 @@ custom-foot: js/browse-js.html
 
 <div id="loadingIcon" class="text-center">
     <div class="spinner-border text-dark" role="status"><span class="visually-hidden">Loading...</span></div>
+</div>
+
+          </div>
 </div>
 
 <div class="row" id="browseItems"></div>
