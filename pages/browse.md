@@ -16,11 +16,11 @@ permalink: /search.html
       <div class="accordion-body text-start">
         <b>How to search?</b>
         <ul>
-        <li>Find stories by typing into the search box above.
-        <li>Click on the title of the story or the "View Full Record" button to see further details about a story.
-        <li>Or click the genre buttons on each story tile to filter your results.
-        <li>Use the "Sort by" box to sort your results by either story, author, date, genres - or random for a surprise!
-        <li>Or simply browse the database by scrolling.
+        <li>Find stories by typing into the search box above.,</li>
+        <li>Click on the title of the story or the "View Full Record" button to see further details about a story.</li>
+        <li>Or click the genre buttons on each story tile to filter your results.</li>
+        <li>Use the "Sort by" box to sort your results by either title, date or random for a surprise!</li>
+        <li>Or simply browse the database by scrolling.</li>
         </ul>
       </div>
     </div>
