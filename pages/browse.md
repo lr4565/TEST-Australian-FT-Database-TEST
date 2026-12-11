@@ -22,4 +22,26 @@ permalink: /search.html
         <li>Use the "Sort by" box to sort your results by either story, author, date, genres - or random for a surprise!
         <li>Or simply browse the database by scrolling.
 
+        </ul>
+      </div>
+    </div>
+  </div>
 
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed fs-6" type="button"
+              data-bs-toggle="collapse" data-bs-target="#moreTips"
+              aria-expanded="false" aria-controls="moreTips">
+        Sensitive content warning
+      </button>
+    </h2>
+    <div id="moreTips" class="accordion-collapse collapse">
+      <div class="accordion-body text-start">
+        <p>Fairy tales deal directly and in code with many issues of sensitivity.</p>
+        <p>This may be a safe way for you to approach these issues, or it may not.</p>
+        <p>We have placed warnings on stories which may feature distressing content.</p>
+        <p>Please take care and seek support if needed.</p> 
+      </div>
+    </div>
+  </div>
+</div>
