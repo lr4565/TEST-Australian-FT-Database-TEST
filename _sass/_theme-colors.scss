@@ -355,4 +355,16 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
+/* Custome colours for the link to source buttons */
 
+.btn-source {
+  background-color: #DCE8D8;
+  border-color: #B5C9AE;
+  color: #293E2C;
+
+  &:hover {
+    background-color: #173D27;
+    border-color: #102E1D;
+    color: #FFFFFF;
+  }
+}
