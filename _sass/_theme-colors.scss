@@ -327,7 +327,23 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
+/* Custome colours for View Full Record buttons */
+
 .btn-record {
+  background-color: #F5EBDD;
+  border-color: #D8C8AA;
+  color: #3F382D;
+
+  &:hover {
+    background-color: #EADCC5;
+    border-color: #C8B695;
+    color: #2F291F;
+  }
+}
+
+/* Custome colours for View on Timeline buttons */
+
+.btn-timeline {
   background-color: #F5EBDD;
   border-color: #D8C8AA;
   color: #3F382D;
