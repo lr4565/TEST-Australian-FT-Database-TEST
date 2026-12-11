@@ -265,7 +265,7 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
 }
 
 
-/* Custome colours for home page buttons */
+/* Custom colours for home page buttons */
 
 .btn-genre-colour {
   background-color: #C8E6CA;
@@ -327,7 +327,7 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
-/* Custome colours for View Full Record buttons */
+/* Custom colours for View Full Record buttons */
 
 .btn-record {
   background-color: #FFEBCD;
@@ -341,7 +341,7 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
-/* Custome colours for View on Timeline buttons */
+/* Custom colours for View on Timeline buttons */
 
 .btn-timeline {
   background-color: #EDE7F3;
@@ -355,7 +355,7 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
-/* Custome colours for the link to source buttons */
+/* Custom colours for the link to source buttons */
 
 .btn-source {
   background-color: #DCE8D8;
@@ -369,7 +369,14 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
   }
 }
 
-/* Custome inactive search results tab colour */
+/* Custom inactive search results tab colour */
+
 .search-tabs .nav-link:not(.active) {
   color: #1abc9c;
 }
+
+/* results box borders */
+#browseItems .card {
+  border-color: #1abc9c;
+}
+
