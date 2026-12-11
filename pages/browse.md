@@ -7,7 +7,7 @@ permalink: /search.html
 ---
 
 <div class="mt-4 text-start">
-  <ul class="nav nav-tabs small" role="tablist">
+  <ul class="nav nav-tabs small search-tabs" role="tablist">
     <li class="nav-item" role="presentation">
       <button class="nav-link active" id="tips-tab"
               data-bs-toggle="tab" data-bs-target="#tips"
