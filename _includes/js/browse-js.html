@@ -59,7 +59,9 @@ function makeCard(obj) {
                 "retelling": "btn-genre-retelling-colour",
                 "not a fairy tale": "btn-genre-notft-colour"
               };
-              btnColor = genreMap[btns[i].trim().toLowerCase()] || "btn-secondary";
+              btnColor = genreMap[btns[i].trim().toLowerCase()] || "btn-secondary";    
+            } else if ({{ f.field | jsonify }} === "distressing_content_flag") {
+                  btnColor = "btn-distressing";
             } else if ({{ f.field | jsonify }} === "subgenre") {
               btnColor = "btn-subgenre-colour";
             } else {
