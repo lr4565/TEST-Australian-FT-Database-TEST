@@ -26,7 +26,6 @@ permalink: /search.html
     </div>
   </div>
 </div>
-
 <div class="accordion mb-3 mt-4" id="warningAccordion">
   <div class="accordion-item">
     <h2 class="accordion-header">
