@@ -7,7 +7,7 @@ permalink: /search.html
 ---
 
 <div class="mt-4 text-start">
-  <ul class="nav nav-tabs" role="tablist">
+  <ul class="nav nav-tabs small" role="tablist">
     <li class="nav-item" role="presentation">
       <button class="nav-link active" id="tips-tab"
               data-bs-toggle="tab" data-bs-target="#tips"
@@ -22,7 +22,7 @@ permalink: /search.html
     </li>
   </ul>
 
-  <div class="tab-content border border-top-0 p-3">
+  <div class="tab-content border border-top-0 p-3 small">
     <div class="tab-pane fade show active" id="tips"
          role="tabpanel" aria-labelledby="tips-tab">
       <ul>
