@@ -414,7 +414,7 @@ function displayItem(record, prev_id, next_id, compound_object) {
     /* add item metadata */
     document.getElementById("item-metadata").innerHTML = generateMetadata(record);
 
-    {% if site.data.theme.browse-buttons == true %}
+    {% if site.data.theme.search-buttons == true %}
     /* add prev+next nav */
     var backUrl = "{{ '/item.html?id=' | relative_url }}" + prev_id;
     var forwardUrl = "{{ '/item.html?id=' | relative_url }}" + next_id;
@@ -424,7 +424,7 @@ function displayItem(record, prev_id, next_id, compound_object) {
             <a id="next-button" class="next btn btn-lg btn-secondary" href="${forwardUrl}">&raquo;</a>
         </div>`;
     /* add bottom buttons to page */
-    document.getElementById("browse-buttons").innerHTML = `<a id="prev-button" class="btn btn-secondary" href="${backUrl}">&laquo; Previous</a>
+    document.getElementById("search-buttons").innerHTML = `<a id="prev-button" class="btn btn-secondary" href="${backUrl}">&laquo; Previous</a>
         <a class="btn btn-secondary" href="{{ '/search.html' | relative_url }}">Back to Search</a>
         <a id="for-button" class="btn btn-secondary" href="${forwardUrl}">Next &raquo;</a>`;
 
@@ -524,7 +524,7 @@ var itemPageInit = function (cb_items) {
     } else if (record_index != -1) {
         // display item if it exists
         var prev_id, next_id;
-        {% if site.data.theme.browse-buttons == true %}
+        {% if site.data.theme.search-buttons == true %}
         // find parents only 
         var parent_items = cb_items.filter(item => !item.parentid );
         var parent_record_index = parent_items.findIndex(item => item.objectid == itemPageId); 
