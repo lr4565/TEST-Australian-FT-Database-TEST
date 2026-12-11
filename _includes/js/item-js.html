@@ -88,19 +88,19 @@ function displayItem(record, prev_id, next_id, compound_object) {
     
     // Then add all other fields
     {% for f in fields %}{% unless f.field == "warning" %}
-        {% if f.browse_link == "true" %}
+        {% if f.search_link == "true" %}
         if (item[{{ f.field | jsonify }}]) {
             var topics = item[{{ f.field | jsonify }}].split(';');
-            var browseLinks = "";
+            var searchLinks = "";
             for (var i = 0, len = topics.length; i < len; i++) {
                 if (topics[i] != "") {
-                    browseLinks += '<a class="btn btn-link" href="{{ '/browse.html' | relative_url }}#' + encodeURIComponent(topics[i].trim()) + '">' + topics[i].trim() + '</a> ';
+                    searchLinks += '<a class="btn btn-link" href="{{ '/search.html' | relative_url }}#' + encodeURIComponent(topics[i].trim()) + '">' + topics[i].trim() + '</a> ';
                 }
             }
             {%- if f.no_colon == "true" %}
-            fields += '<dt class="field">{{ f.display_name }}</dt> <dd class="field-value">' + browseLinks + '</dd>';
+            fields += '<dt class="field">{{ f.display_name }}</dt> <dd class="field-value">' + searchLinks + '</dd>';
             {%- else %}
-            fields += '<dt class="field">{{ f.display_name }}:</dt> <dd class="field-value">' + browseLinks + '</dd>';
+            fields += '<dt class="field">{{ f.display_name }}:</dt> <dd class="field-value">' + searchLinks + '</dd>';
             {%- endif %}
         }
         {%- else -%}
@@ -414,7 +414,7 @@ function displayItem(record, prev_id, next_id, compound_object) {
     /* add item metadata */
     document.getElementById("item-metadata").innerHTML = generateMetadata(record);
 
-    {% if site.data.theme.browse-buttons == true %}
+    {% if site.data.theme.search-buttons == true %}
     /* add prev+next nav */
     var backUrl = "{{ '/item.html?id=' | relative_url }}" + prev_id;
     var forwardUrl = "{{ '/item.html?id=' | relative_url }}" + next_id;
@@ -424,8 +424,8 @@ function displayItem(record, prev_id, next_id, compound_object) {
             <a id="next-button" class="next btn btn-lg btn-secondary" href="${forwardUrl}">&raquo;</a>
         </div>`;
     /* add bottom buttons to page */
-    document.getElementById("browse-buttons").innerHTML = `<a id="prev-button" class="btn btn-secondary" href="${backUrl}">&laquo; Previous</a>
-        <a class="btn btn-secondary" href="{{ '/browse.html' | relative_url }}">Back to browse</a>
+    document.getElementById("search-buttons").innerHTML = `<a id="prev-button" class="btn btn-secondary" href="${backUrl}">&laquo; Previous</a>
+        <a class="btn btn-secondary" href="{{ '/search.html' | relative_url }}">Back to Search</a>
         <a id="for-button" class="btn btn-secondary" href="${forwardUrl}">Next &raquo;</a>`;
 
     /* add back forward key functionality for modal arrows */
@@ -524,7 +524,7 @@ var itemPageInit = function (cb_items) {
     } else if (record_index != -1) {
         // display item if it exists
         var prev_id, next_id;
-        {% if site.data.theme.browse-buttons == true %}
+        {% if site.data.theme.search-buttons == true %}
         // find parents only 
         var parent_items = cb_items.filter(item => !item.parentid );
         var parent_record_index = parent_items.findIndex(item => item.objectid == itemPageId); 
@@ -547,7 +547,7 @@ var itemPageInit = function (cb_items) {
     } else {
         /* no item with that ID */
         document.getElementById("bc-title").innerHTML = 'Not found?';
-        document.getElementById("item-title").innerHTML = 'Sorry, item not found. Please visit <a href="{{ "/browse.html" | relative_url }}">Browse page</a> to find an item.';
+        document.getElementById("item-title").innerHTML = 'Sorry, item not found. Please visit <a href="{{ "/search.html" | relative_url }}">Search page</a> to find an item.';
     }
 
     /* all done, so hide loading animation */
