@@ -1,6 +1,6 @@
 ---
 title: Search
-layout: search
+layout: browse
 permalink: /search.html
 # see _data/config-search.csv for display options
 # the Search visualization will be added below the content in this file
