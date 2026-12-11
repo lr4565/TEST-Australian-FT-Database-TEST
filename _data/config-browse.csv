@@ -1,6 +1,6 @@
 field,display_name,btn,hidden,sort_name
 creator,Creator,,,
 date,Date,,,Date
-distressing_content_flag,Please note,true,,
+distressing_content_flag,⚠️,true,,
 genre,Story elements,true,,
 subgenre,,true,,
