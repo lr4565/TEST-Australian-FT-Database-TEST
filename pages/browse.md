@@ -34,8 +34,7 @@ permalink: /search.html
     </div>
     <div class="tab-pane fade" id="warning"
          role="tabpanel" aria-labelledby="warning-tab">
-      <p>Fairy tales deal directly and in code with many issues of sensitivity.</p>
-      <p>This may be a safe way for you to approach these issues, or it may not.</p>
+      <p>Fairy tales deal directly and indirectly with many issues of sensitivity.</p>
       <p>We have placed warnings on stories which may feature distressing content.</p>
       <p>Please take care and seek support if needed.</p>
     </div>
