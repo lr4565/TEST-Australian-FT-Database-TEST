@@ -12,13 +12,16 @@ We have placed warnings on stories which may feature distressing content.
 
 Please take care and seek support if needed.
 
-
 ## Seek support
 
+<a href="https://www.lifeline.org.au/" target="_blank" rel="noopener noreferrer">Lifeline</a>
 
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">Beyond Blue</a>
 
 ## Australian Fairy Tale Society Policies
 
-Cultural sensitivity statement to go here.
+<a href="https://www.lifeline.org.au/" target="_blank" rel="noopener noreferrer">Cultural Sensitivity Statement</a>
 
-Warnings about possibly triggering content.
+<a href="https://www.lifeline.org.au/" target="_blank" rel="noopener noreferrer">Maybe the triggering content one</a>
+
+
