@@ -16,7 +16,7 @@ Please take care and seek support if needed.
 
 <a href="https://www.lifeline.org.au/" target="_blank" rel="noopener noreferrer">Lifeline</a>
 
-<a href="https://example.com" target="_blank" rel="noopener noreferrer">Beyond Blue</a>
+<a href="https://www.beyondblue.org.au/" target="_blank" rel="noopener noreferrer">Beyond Blue</a>
 
 ## Australian Fairy Tale Society Policies
 
