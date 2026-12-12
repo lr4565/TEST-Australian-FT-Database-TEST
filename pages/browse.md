@@ -27,9 +27,9 @@ permalink: /search.html
          role="tabpanel" aria-labelledby="tips-tab">
       <ul>
         <li>Type in the search box to find stories</li>
-        <li>Click a title or “More about this story" for further details about the tale</li>
+        <li>Click a title or “More about this story" for further details</li>
         <li>Click story element buttons to filter results</li>
-        <li>Use the “Sort by” options to change the order of results displayed.</li>
+        <li>Use the “Sort by” options to change the order of stories displayed.</li>
       </ul>
     </div>
     <div class="tab-pane fade" id="warning"
