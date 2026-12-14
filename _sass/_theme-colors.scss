@@ -437,3 +437,12 @@ $_luminance-list: .0008 .001 .0011 .0013 .0015 .0017 .002 .0022 .0025 .0027 .003
     color: white;
   }
 }
+
+/* results page > distressing content tile text */
+.content-warning {
+  display: inline-block;
+  background-color: #FCE8E8;
+  color: #8B1E2D;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
