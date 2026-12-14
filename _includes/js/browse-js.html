@@ -48,8 +48,13 @@ function makeCard(obj) {
     card += '<p class="card-text small">';
     {% for f in fields %}{% unless f.hidden == 'true' %}
     if(obj[{{ f.field | jsonify }}]){
+    {% if f.field == 'distressing_content_flag' %}
+    card += '<span style="color: #b00020;">⚠️ Contains distressing content</span>';
+    {% else %}
     {% if f.display_name %}card += '<strong>{{ f.display_name }}:</strong> ';{% endif %}
-    {% if f.btn == 'true' %}
+    {% endif %}
+    {% if f.field == 'distressing_content_flag' %}
+    {% elsif f.btn == 'true' %}
     var btns = obj[{{ f.field | jsonify }}].split(";");
     for (var i = 0, len = btns.length; i < len; i++) {
       if(btns[i] != "") {
