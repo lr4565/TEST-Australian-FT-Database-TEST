@@ -49,7 +49,7 @@ function makeCard(obj) {
     {% for f in fields %}{% unless f.hidden == 'true' %}
     if(obj[{{ f.field | jsonify }}]){
     {% if f.field == 'distressing_content_flag' %}
-    card += '<span class="content-warning">⚠️ Includes sensitive themes</span>';
+    card += '<span class="content-warning">⚠️ Includes sensitive content</span>';
     {% else %}
     {% if f.display_name %}card += '<strong>{{ f.display_name }}:</strong> ';{% endif %}
     {% endif %}
